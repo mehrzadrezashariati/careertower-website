@@ -361,3 +361,24 @@ main.container.legal{max-width:880px;margin:0 auto;padding:40px 34px 90px}main.c
 .mk-win p{margin:0;padding:14px;font-size:13px;color:#33444e}
 @media(max-width:900px){.hw-player{grid-template-columns:1fr}.hw-tabs{position:static;grid-template-columns:repeat(5,minmax(0,1fr))}.hw-tabs button{flex-direction:column;align-items:flex-start;gap:4px;padding:10px}.hw-tabs button b{font-size:12px}.hw-screen{padding:16px}}
 .hw-tabs button.on .hw-prog{animation:none;width:100%;height:2px}
+/* refresh 2026-12: Scotti animated chat */
+.ct-chat[data-anim]{position:relative;overflow:hidden}
+.sc-log{height:330px;overflow:hidden;scroll-behavior:smooth;display:flex;flex-direction:column}
+.sc-log>*{display:none}.sc-log>.show{display:block;animation:hwin .35s ease}
+.sc-log .ty{white-space:pre-wrap}
+.ct-chat .sc{position:relative}
+.ct-chat .sc.speak:after{content:"🔊";position:absolute;right:-10px;top:-10px;font-size:16px;background:#fff;border-radius:50%;padding:3px;box-shadow:0 3px 8px rgba(0,0,0,.12);animation:scpulse .8s ease-in-out infinite}
+.ct-chat .sc.speak{box-shadow:0 0 0 2px #cc9f22}
+@keyframes scpulse{50%{transform:scale(1.18)}}
+.sc-ev{align-self:center;margin:2px 0 12px;font-size:12px;font-weight:800;color:#8a6420;background:#f6eed8;border-radius:999px;padding:5px 12px}
+.sc-dots{display:none;gap:5px;padding:12px 16px;background:#eef3ef;width:max-content;margin-top:-4px}
+.sc-dots.show{display:flex}.sc-dots i{width:7px;height:7px;border-radius:50%;background:#7d9aa6;animation:scdot 1s infinite}.sc-dots i:nth-child(2){animation-delay:.15s}.sc-dots i:nth-child(3){animation-delay:.3s}
+@keyframes scdot{40%{transform:translateY(-5px);opacity:.5}}
+.sc-wave{display:none;align-items:center;gap:10px;margin-top:10px;font-size:12.5px;color:#2c6b59;font-weight:700}
+.sc-wave.show{display:flex}.sc-wave em{font-style:normal}.sc-wave span{display:flex;gap:3px;align-items:center;height:18px}
+.sc-wave i{width:3px;background:#3f8f78;border-radius:2px;animation:scwave .9s ease-in-out infinite}.sc-wave i:nth-child(2){animation-delay:.1s}.sc-wave i:nth-child(3){animation-delay:.2s}.sc-wave i:nth-child(4){animation-delay:.3s}.sc-wave i:nth-child(5){animation-delay:.4s}
+@keyframes scwave{0%,100%{height:4px}50%{height:18px}}
+.ct-chat-b span{transition:transform .15s,background .2s,border-color .2s}
+.ct-chat-b span.press{transform:scale(.95);background:#f6eed8;border-color:#cc9f22}
+.ct-chat-b span.rec{background:#e3efe9;border-color:#3f8f78;color:#2c6b59}
+.still .sc-log{height:auto}
