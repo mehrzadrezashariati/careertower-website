@@ -260,3 +260,16 @@ main.container.legal{max-width:880px;margin:0 auto;padding:40px 34px 90px}main.c
 @media(min-width:1181px) and (max-width:1340px){.ct-page .desktop-nav{gap:18px}.ct-page .desktop-nav a{font-size:14px}}
 @media(min-width:1181px){html[lang="el"] .ct-page .desktop-nav{gap:16px}html[lang="el"] .ct-page .desktop-nav a{font-size:13.5px}html[lang="el"] .ct-page .site-header .brand{margin-right:18px}}
 @media(min-width:1181px) and (max-width:1340px){html[lang="el"] .ct-page .desktop-nav{gap:12px}html[lang="el"] .ct-page .desktop-nav a{font-size:12.5px}}
+/* refresh 2026-12: header stands out – deep navy bar, thin gold line */
+.ct-page .site-header{background:#0b2233f7!important;backdrop-filter:blur(14px);box-shadow:inset 0 -1px 0 rgba(204,159,34,.6),0 8px 24px rgba(6,22,32,.18)}
+.ct-page .site-header .brand{color:#fff}
+.ct-page .site-header .brand small{color:#cc9f22}
+.ct-page .site-header .brand-mark{color:#fff;border-color:transparent}
+.ct-page .desktop-nav a{color:#dbe5ea!important}
+.ct-page .desktop-nav a:hover{color:#fff!important}
+.ct-page .desktop-nav a.on{color:#fff!important;box-shadow:inset 0 -2px 0 #cc9f22!important}
+.ct-page .nav-login{color:#fff;border-color:rgba(255,255,255,.35)}
+.ct-page .nav-login:hover,.ct-page .nav-login.on{color:#fff;border-color:#cc9f22}
+.ct-page .lang-switch{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22)}
+.ct-page .lang-switch button.on,.ct-page .lang-switch button[aria-pressed="true"]{background:rgba(255,255,255,.16)}
+.ct-page .menu-toggle{color:#fff}
