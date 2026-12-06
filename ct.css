@@ -421,3 +421,36 @@ main>.hw-sec:first-child .hw-screen{min-height:430px;padding:24px}
 @media (prefers-reduced-motion:reduce){.ob-card.show{animation:none;opacity:1}}
 .ob-stage{height:430px}.ob-owl{width:128px;height:128px}.ob-sec .ct-top{margin-bottom:0}.ob-sec{padding-top:26px}
 .ob-sec .ct-aside{font-size:15px}
+/* Scotti on every page (A1 2026-12-06: "viel mehr im Vordergrund, on the spot") */
+.sv{position:fixed;right:22px;bottom:22px;z-index:900;display:flex;flex-direction:column;align-items:flex-end;gap:10px;font-family:'DM Sans',sans-serif;opacity:0;transform:translateY(30px);transition:opacity .5s,transform .5s cubic-bezier(.2,.8,.25,1.3)}
+.sv.in{opacity:1;transform:none}
+.sv-owl{width:84px;height:84px;padding:0;border:0;border-radius:50%;background:none;cursor:pointer;box-shadow:0 12px 30px rgba(6,22,32,.35),0 0 0 3px #cc9f22;transition:transform .2s}
+.sv-owl:hover{transform:scale(1.06) rotate(-3deg)}
+.sv.hi .sv-owl{animation:svwave 1s ease 2}
+@keyframes svwave{25%{transform:rotate(-10deg)}75%{transform:rotate(8deg)}}
+.sv.talk .scf .ms{display:none}.sv.talk .scf .mt{display:inline;animation:sctalk .22s ease-in-out infinite alternate}
+.sv-bub{position:relative;max-width:300px;background:#fff;color:#1b3546;border-radius:16px 16px 4px 16px;padding:13px 16px;font-size:14.5px;line-height:1.5;box-shadow:0 14px 34px rgba(6,22,32,.22);border:1px solid #e6dcc0;cursor:pointer;opacity:0;transform:translateY(8px) scale(.96);pointer-events:none;transition:opacity .3s,transform .3s}
+.sv-bub.show{opacity:1;transform:none;pointer-events:auto}
+.sv-bub .sv-dots{display:none;gap:4px}.sv-bub.wait .sv-dots{display:flex}.sv-bub.wait .sv-bt{display:none}
+.sv-dots i{width:7px;height:7px;border-radius:50%;background:#7d9aa6;animation:scdot 1s infinite}.sv-dots i:nth-child(2){animation-delay:.15s}.sv-dots i:nth-child(3){animation-delay:.3s}
+.sv-panel{display:none;width:330px;background:#fff;border-radius:18px;padding:20px 20px 16px;box-shadow:0 20px 50px rgba(6,22,32,.3);border-top:4px solid #cc9f22;position:relative}
+.sv.open .sv-panel{display:block;animation:hwin .3s ease}
+.sv-x{position:absolute;right:10px;top:8px;border:0;background:none;font-size:15px;color:#5c6e79;cursor:pointer;padding:6px}
+.sv-n{display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#a67c40;margin-bottom:8px}
+.sv-t{margin:0 0 12px;font-size:15px;line-height:1.55;color:#1b3546}
+.sv-acts{display:grid;gap:7px}
+.sv-acts a{display:block;text-decoration:none;font-weight:700;font-size:14px;color:#0e2a3b;background:#f6f3ea;border:1px solid #e6dcc0;border-radius:10px;padding:9px 12px;transition:background .2s,border-color .2s}
+.sv-acts a:hover{background:#cc9f22;border-color:#cc9f22}
+.sv-f{display:block;margin-top:12px;font-size:11.5px;line-height:1.45;color:#7a8a93}
+@media(max-width:640px){.sv{right:12px;bottom:12px}.sv-owl{width:64px;height:64px}.sv-bub{max-width:240px;font-size:13.5px}.sv-panel{width:min(330px,calc(100vw - 24px))}}
+@media (prefers-reduced-motion:reduce){.sv,.sv-bub{transition:none}.sv.hi .sv-owl{animation:none}}
+@media print{.sv{display:none}}
+.sv-jr{margin-top:12px;border-top:1px solid #ece6d6;padding-top:10px}
+.sv-jr summary{cursor:pointer;font-weight:800;font-size:13.5px;color:#0e2a3b;list-style:none}.sv-jr summary::-webkit-details-marker{display:none}
+.sv-jr summary:after{content:" ▾";color:#cc9f22}.sv-jr[open] summary:after{content:" ▴"}
+.sv-jr ol{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:7px;counter-reset:j}
+.sv-jr li{counter-increment:j;display:grid;grid-template-columns:24px 1fr;column-gap:8px;font-size:13px;line-height:1.45;color:#33444e}
+.sv-jr li:before{content:counter(j);grid-row:span 2;width:22px;height:22px;border-radius:50%;background:#0e2a3b;color:#cc9f22;font-weight:800;font-size:11.5px;display:grid;place-items:center}
+.sv-jr li b{color:#0e2a3b;font-size:13px}
+.sv-panel{max-height:calc(100vh - 150px);overflow:auto}
+.sv.open .sv-bub{display:none}.sv-panel{max-height:calc(100vh - 230px)}
