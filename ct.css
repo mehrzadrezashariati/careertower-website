@@ -454,3 +454,11 @@ main>.hw-sec:first-child .hw-screen{min-height:430px;padding:24px}
 .sv-jr li b{color:#0e2a3b;font-size:13px}
 .sv-panel{max-height:calc(100vh - 150px);overflow:auto}
 .sv.open .sv-bub{display:none}.sv-panel{max-height:calc(100vh - 230px)}
+/* Scotti can be minimized (A1 2026-12-06) */
+.sv-min{position:absolute;right:-4px;bottom:62px;width:24px;height:24px;border-radius:50%;border:1px solid #d9cfae;background:#fff;color:#0e2a3b;font:800 15px/1 'DM Sans',sans-serif;cursor:pointer;box-shadow:0 3px 8px rgba(0,0,0,.18);display:grid;place-items:center;padding:0 0 2px}
+.sv-min:hover{background:#cc9f22;border-color:#cc9f22}
+.sv.mini .sv-min,.sv.mini .sv-bub,.sv.mini .sv-panel{display:none}
+.sv.mini .sv-owl{width:44px;height:44px;opacity:.85;box-shadow:0 6px 16px rgba(6,22,32,.3),0 0 0 2px #cc9f22}
+.sv.mini .sv-owl:hover{opacity:1}
+.sv.mini.hi .sv-owl{animation:none}
+@media(max-width:640px){.sv-min{bottom:44px}}
