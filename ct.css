@@ -393,3 +393,8 @@ main.container.legal{max-width:880px;margin:0 auto;padding:40px 34px 90px}main.c
 .talk .scf .ms{display:none}.talk .scf .mt{display:inline;animation:sctalk .22s ease-in-out infinite alternate}
 @keyframes sctalk{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
 .ct-chat-av{width:46px;height:46px;background:none;overflow:hidden;border-radius:50%}
+/* player first on the page: visible without scrolling */
+main>.hw-sec:first-child{padding-top:34px;padding-bottom:60px}
+main>.hw-sec:first-child .ct-top{margin-bottom:20px;align-items:end}
+main>.hw-sec:first-child h2{font-size:clamp(30px,3.2vw,44px)}
+main>.hw-sec:first-child .hw-screen{min-height:430px;padding:24px}

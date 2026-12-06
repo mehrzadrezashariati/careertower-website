@@ -80,7 +80,7 @@ document.querySelectorAll('.hw-player').forEach(P=>{const panes=[...P.querySelec
   try{await sleep(300);await S[+m.dataset.anim](m,run);cursor(m).style.opacity=0;if(m._run===run&&vis)play((i+1)%panes.length)}catch(e){if(e!=='stop')console.error(e)}}
  tabs.forEach((t,k)=>t.addEventListener('click',()=>{vis=true;play(k)}));
  if(reduce||!('IntersectionObserver' in window)){panes.forEach(still);show(0);tabs.forEach((t,k)=>t.addEventListener('click',()=>show(k)));return}
- show(0);new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&e.intersectionRatio>.4){if(!vis){vis=true;play(idx)}}else if(!e.isIntersecting){vis=false;if(cur)cur._run=null}}),{threshold:[0,.4,.7]}).observe(P)});
+ show(0);vis=true;play(0);new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){if(!vis){vis=true;play(idx)}}else{vis=false;if(cur)cur._run=null}}),{threshold:[0]}).observe(P)});
 // language switch: restart so typed texts follow the new language
 document.getElementById('ctLang')&&document.getElementById('ctLang').addEventListener('click',()=>setTimeout(()=>ms.forEach(m=>{if(m._run){m._run=null;setTimeout(()=>loop(m),400)}}),50));
 })();
