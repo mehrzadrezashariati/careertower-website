@@ -382,3 +382,14 @@ main.container.legal{max-width:880px;margin:0 auto;padding:40px 34px 90px}main.c
 .ct-chat-b span.press{transform:scale(.95);background:#f6eed8;border-color:#cc9f22}
 .ct-chat-b span.rec{background:#e3efe9;border-color:#3f8f78;color:#2c6b59}
 .still .sc-log{height:auto}
+
+/* Scotti owl (A1 2026-12-06: variant B) */
+.scf{display:block;width:100%;height:100%}
+.scf .ey{transform-box:fill-box;transform-origin:center;animation:scblink 4.2s infinite}
+@keyframes scblink{0%,93%,100%{transform:scaleY(1)}95.5%{transform:scaleY(.1)}}
+.scf .hd{transform-box:view-box;transform-origin:60px 100px;animation:scbob 6s ease-in-out infinite}
+@keyframes scbob{0%,100%{transform:rotate(0)}50%{transform:rotate(-2deg)}}
+.scf .mt{display:none;transform-box:fill-box;transform-origin:center}
+.talk .scf .ms{display:none}.talk .scf .mt{display:inline;animation:sctalk .22s ease-in-out infinite alternate}
+@keyframes sctalk{from{transform:scaleY(.25)}to{transform:scaleY(1)}}
+.ct-chat-av{width:46px;height:46px;background:none;overflow:hidden;border-radius:50%}

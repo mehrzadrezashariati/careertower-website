@@ -60,11 +60,11 @@ const S={
  await cap(m,run,'q5b');await click(m,run,op);win.classList.add('show');await sleep(1600);se.classList.add('show');
  await cap(m,run,'q5c');await click(m,run,se);done.classList.add('show');await sleep(2400)},
 9:async(m,run)=>{const log=m.querySelector('.sc-log'),bs=[...log.children],dots=m.querySelector('.sc-dots'),wave=m.querySelector('.sc-wave'),mic=m.querySelector('[data-a=mic]'),rd=m.querySelector('[data-a=read]'),ty=b=>b.querySelector('.ty');
- const down=()=>{log.scrollTop=log.scrollHeight};bs.forEach(b=>{b.classList.remove('show','speak');const t=ty(b);if(t)t.textContent=''});log.scrollTop=0;dots.classList.remove('show');wave.classList.remove('show');mic.classList.remove('rec');
- const say=async(b,k,ms)=>{dots.classList.add('show');await sleep(1000);stop(m,run);dots.classList.remove('show');b.classList.add('show');down();const t=ty(b),s=src(m,k);t.textContent='';for(const ch of s){t.textContent+=ch;if(t.textContent.length%12===0)down();await sleep(ms);stop(m,run)}down()};
+ const down=()=>{log.scrollTop=log.scrollHeight};m.classList.remove('talk');bs.forEach(b=>{b.classList.remove('show','speak');const t=ty(b);if(t)t.textContent=''});log.scrollTop=0;dots.classList.remove('show');wave.classList.remove('show');mic.classList.remove('rec');
+ const say=async(b,k,ms)=>{dots.classList.add('show');await sleep(1000);stop(m,run);dots.classList.remove('show');b.classList.add('show');down();m.classList.add('talk');const t=ty(b),s=src(m,k);t.textContent='';for(const ch of s){t.textContent+=ch;if(t.textContent.length%12===0)down();await sleep(ms);if(m._run!==run){m.classList.remove('talk');throw 'stop'}}m.classList.remove('talk');down()};
  await sleep(500);await say(bs[0],'sg1',14);await sleep(900);
  await click(m,run,mic);mic.classList.add('rec');wave.classList.add('show');await sleep(900);bs[1].classList.add('show');down();await type(m,run,ty(bs[1]),src(m,'scQ'),34);await sleep(300);wave.classList.remove('show');mic.classList.remove('rec');
- await say(bs[2],'scA',11);await sleep(500);await click(m,run,rd);bs[2].classList.add('speak');await sleep(2600);bs[2].classList.remove('speak');
+ await say(bs[2],'scA',11);await sleep(500);await click(m,run,rd);bs[2].classList.add('speak');m.classList.add('talk');await sleep(2600);m.classList.remove('talk');bs[2].classList.remove('speak');
  await sleep(500);bs[3].classList.add('show');down();await sleep(900);await say(bs[4],'sg2',13);await sleep(3200)}};
 async function loop(m){const run={};m._run=run;const n=+m.dataset.anim;
  try{while(m._run===run){await S[n](m,run);cursor(m).style.opacity=0;await sleep(500)}}catch(e){if(e!=='stop')console.error(e)}}
