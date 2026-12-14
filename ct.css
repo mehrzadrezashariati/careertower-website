@@ -462,3 +462,33 @@ main>.hw-sec:first-child .hw-screen{min-height:430px;padding:24px}
 .sv.mini .sv-owl:hover{opacity:1}
 .sv.mini.hi .sv-owl{animation:none}
 @media(max-width:640px){.sv-min{bottom:44px}}
+/* Flyer downloads (flyer.js) */
+.desktop-nav a.fl-nav,.mobile-nav a.fl-nav{background:#d4a856;color:#10283a;padding:8px 13px;border-radius:5px;font-weight:800}
+.desktop-nav a.fl-nav:hover{background:#e3bd72;color:#10283a}
+.fl-hero-btn{background:#d4a856;color:#10283a;border-color:#d4a856}
+.fl-band{background:linear-gradient(180deg,#fbf5e8,#f6ecd6);border-top:4px solid #d4a856;border-bottom:1px solid #ead9b4;padding:64px 0 70px}
+.fl-head{max-width:760px;margin:0 auto 34px;text-align:center}
+.fl-head .eyebrow{color:#9a7128}
+.fl-head h2{margin:12px 0 14px;font-size:clamp(28px,3.4vw,46px)}
+.fl-head h2 em{color:#b8873a}
+.fl-head p:last-child{color:#4f5f68;font-size:16px;line-height:1.7;margin:0}
+.fl-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.fl-card{display:flex;flex-direction:column;background:#fff;border:1px solid #e6d7b6;border-radius:8px;padding:14px;box-shadow:0 10px 28px rgba(60,45,10,.08);transition:transform .2s,box-shadow .2s}
+.fl-card:hover{transform:translateY(-4px);box-shadow:0 16px 36px rgba(60,45,10,.16)}
+.fl-card.mine{border:2px solid #d4a856;box-shadow:0 14px 34px rgba(180,130,40,.25)}
+.fl-card img{width:100%;height:auto;aspect-ratio:420/595;object-fit:cover;border:1px solid #eee;border-radius:4px;display:block}
+.fl-lang{font-family:Manrope,sans-serif;font-weight:800;font-size:20px;color:#12293c;margin-top:14px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fl-lang small{font-family:'DM Sans',sans-serif;font-size:11px;font-weight:800;background:#d4a856;color:#10283a;padding:3px 8px;border-radius:20px}
+.fl-meta{font-size:12px;color:#6b7a82;margin:4px 0 14px}
+.fl-btn{margin-top:auto;background:#12293c;color:#fff;font-weight:800;font-size:14px;padding:13px 14px;border-radius:5px;display:flex;justify-content:space-between}
+.fl-card.mine .fl-btn{background:#d4a856;color:#10283a}
+@media(max-width:900px){.fl-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.fl-grid{gap:12px}.fl-lang{font-size:17px}}
+.fl-pill{background:#d4a856;color:#10283a;padding:10px 14px;border-radius:5px;font-size:12px;font-weight:800;white-space:nowrap}
+.fl-pill:hover{background:#e3bd72}
+.fl-card{text-align:left;align-items:stretch;gap:0}
+.fl-card img{height:auto!important;max-height:none!important;margin:0!important}
+.fl-btn{align-items:center;gap:10px}
+@media(max-width:520px){.fl-pill{padding:8px 10px;font-size:11px}.fl-grid{grid-template-columns:1fr 1fr}}
+@media(min-width:1181px) and (max-width:1500px){.ct-page .desktop-nav{gap:16px}.ct-page .desktop-nav a{font-size:13.5px}html[lang="el"] .ct-page .desktop-nav{gap:11px}html[lang="el"] .ct-page .desktop-nav a{font-size:12px}html[lang="el"] .ct-page .nav-actions{gap:8px}}
+@media(min-width:1181px) and (max-width:1300px){.ct-page .desktop-nav{display:none}.menu-toggle{display:block}.mobile-nav{top:84px}.mobile-nav.show{display:flex}}@media(min-width:1181px) and (max-width:1380px){html[lang="el"] .ct-page .desktop-nav{display:none}html[lang="el"] .menu-toggle{display:block}html[lang="el"] .mobile-nav{top:84px}html[lang="el"] .mobile-nav.show{display:flex}}
